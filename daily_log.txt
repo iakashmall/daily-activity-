@@ -336,3 +336,4 @@
 2026-12-10 11:55:42 — feat: add minor utility function
 2026-12-10 11:57:57 — chore: update dependencies
 2026-12-12 23:31:03 — style: format code consistently
+2026-12-12 23:34:59 — feat: add minor utility function
